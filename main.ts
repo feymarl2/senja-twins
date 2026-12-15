@@ -19,6 +19,10 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Senja Twins entrypoint: hands the dusk-harbor spot-the-difference game to the judge.
+const SENJA_TWINS_TITLE = 'Senja Twins — Spot the Difference';
+const SENJA_TWINS_CHAPTERS = 3;
+console.log(`${SENJA_TWINS_TITLE}: ${SENJA_TWINS_CHAPTERS} chapters, lantern trophy finale`);
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
